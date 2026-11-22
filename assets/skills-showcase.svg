@@ -1,0 +1,851 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="420" viewBox="0 0 660 420">
+
+        <defs>
+
+            <linearGradient id="panelGradient"
+                x1="0" y1="0" x2="1" y2="1">
+
+                <stop offset="0%"
+                    stop-color="#171B25"/>
+
+                <stop offset="100%"
+                    stop-color="#0C0E14"/>
+
+            </linearGradient>
+
+            <linearGradient id="chakraGradient"
+                x1="0" y1="0" x2="1" y2="0">
+
+                <stop offset="0%"
+                    stop-color="#2370E6"/>
+
+                <stop offset="100%"
+                    stop-color="#78C8FF"/>
+
+            </linearGradient>
+
+            <filter id="softGlow"
+                x="-50%" y="-50%"
+                width="200%" height="200%">
+
+                <feGaussianBlur
+                    stdDeviation="3"
+                    result="blur"/>
+
+                <feMerge>
+                    <feMergeNode in="blur"/>
+                    <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+
+            </filter>
+
+            <pattern id="dots"
+                width="28" height="28"
+                patternUnits="userSpaceOnUse">
+
+                <circle cx="2" cy="2" r="1"
+                    fill="#FFFFFF"
+                    opacity="0.08"/>
+
+            </pattern>
+
+        </defs>
+        
+
+        <rect x="1" y="1"
+            width="658"
+            height="418"
+            rx="18"
+            fill="url(#panelGradient)"
+            stroke="#FF7A00"
+            stroke-opacity="0.65"
+            stroke-width="1.5"/>
+        
+
+        <rect x="2" y="2"
+            width="656"
+            height="416"
+            rx="17"
+            fill="url(#dots)"/>
+        
+
+            <circle cx="630"
+                cy="36" r="17"
+                fill="none"
+                stroke="#78C8FF"
+                stroke-opacity="0.35"
+                stroke-width="1.5"/>
+            
+
+            <circle cx="630"
+                cy="36" r="7"
+                fill="url(#chakraGradient)"
+                opacity="0.75"/>
+            
+
+        <text x="22" y="34"
+            fill="#FF7A00"
+            font-family="monospace"
+            font-size="12"
+            font-weight="bold"
+            letter-spacing="2">
+
+            // JUTSU ARSENAL
+
+        </text>
+        
+
+        <text x="22" y="70"
+            fill="#F5F5F5"
+            font-family="Arial, sans-serif"
+            font-size="25"
+            font-weight="bold">
+
+            Tools I fight with
+
+        </text>
+        
+
+            <text x="638"
+                y="34"
+                text-anchor="end"
+                fill="#A0A9B8"
+                font-family="monospace"
+                font-size="9"
+                letter-spacing="1">
+
+                15 TECHNIQUES
+
+            </text>
+            
+
+        <line x1="22" y1="91"
+            x2="638" y2="91"
+            stroke="#FFD700"
+            stroke-opacity="0.35"
+            stroke-width="1"/>
+        
+
+            <g>
+
+                <rect x="22.00"
+                    y="125"
+                    width="116.00"
+                    height="48"
+                    rx="10"
+                    fill="#171B25"
+                    stroke="#E34F26"
+                    stroke-opacity="0.75"
+                    stroke-width="1.1"
+                    filter="url(#softGlow)"/>
+
+                <rect x="29.00"
+                    y="134"
+                    width="27"
+                    height="29"
+                    rx="5"
+                    fill="#E34F26"
+                    fill-opacity="0.18"/>
+
+                <text x="42.50"
+                    y="153"
+                    text-anchor="middle"
+                    fill="#E34F26"
+                    font-family="Arial, sans-serif"
+                    font-size="10"
+                    font-weight="bold">
+
+                    5
+
+                </text>
+
+                <text x="62.00"
+                    y="154"
+                    fill="#F5F5F5"
+                    font-family="Arial, sans-serif"
+                    font-size="11"
+                    font-weight="bold">
+
+                    HTML5
+
+                </text>
+
+            </g>
+            
+
+            <g>
+
+                <rect x="147.00"
+                    y="125"
+                    width="116.00"
+                    height="48"
+                    rx="10"
+                    fill="#171B25"
+                    stroke="#663399"
+                    stroke-opacity="0.75"
+                    stroke-width="1.1"
+                    filter="url(#softGlow)"/>
+
+                <rect x="154.00"
+                    y="134"
+                    width="27"
+                    height="29"
+                    rx="5"
+                    fill="#663399"
+                    fill-opacity="0.18"/>
+
+                <text x="167.50"
+                    y="153"
+                    text-anchor="middle"
+                    fill="#663399"
+                    font-family="Arial, sans-serif"
+                    font-size="10"
+                    font-weight="bold">
+
+                    C
+
+                </text>
+
+                <text x="187.00"
+                    y="154"
+                    fill="#F5F5F5"
+                    font-family="Arial, sans-serif"
+                    font-size="11"
+                    font-weight="bold">
+
+                    CSS3
+
+                </text>
+
+            </g>
+            
+
+            <g>
+
+                <rect x="272.00"
+                    y="125"
+                    width="116.00"
+                    height="48"
+                    rx="10"
+                    fill="#171B25"
+                    stroke="#F7DF1E"
+                    stroke-opacity="0.75"
+                    stroke-width="1.1"
+                    filter="url(#softGlow)"/>
+
+                <rect x="279.00"
+                    y="134"
+                    width="27"
+                    height="29"
+                    rx="5"
+                    fill="#F7DF1E"
+                    fill-opacity="0.18"/>
+
+                <text x="292.50"
+                    y="153"
+                    text-anchor="middle"
+                    fill="#F7DF1E"
+                    font-family="Arial, sans-serif"
+                    font-size="10"
+                    font-weight="bold">
+
+                    JS
+
+                </text>
+
+                <text x="312.00"
+                    y="154"
+                    fill="#F5F5F5"
+                    font-family="Arial, sans-serif"
+                    font-size="11"
+                    font-weight="bold">
+
+                    JavaScript
+
+                </text>
+
+            </g>
+            
+
+            <g>
+
+                <rect x="397.00"
+                    y="125"
+                    width="116.00"
+                    height="48"
+                    rx="10"
+                    fill="#171B25"
+                    stroke="#3178C6"
+                    stroke-opacity="0.75"
+                    stroke-width="1.1"
+                    filter="url(#softGlow)"/>
+
+                <rect x="404.00"
+                    y="134"
+                    width="27"
+                    height="29"
+                    rx="5"
+                    fill="#3178C6"
+                    fill-opacity="0.18"/>
+
+                <text x="417.50"
+                    y="153"
+                    text-anchor="middle"
+                    fill="#3178C6"
+                    font-family="Arial, sans-serif"
+                    font-size="10"
+                    font-weight="bold">
+
+                    TS
+
+                </text>
+
+                <text x="437.00"
+                    y="154"
+                    fill="#F5F5F5"
+                    font-family="Arial, sans-serif"
+                    font-size="11"
+                    font-weight="bold">
+
+                    TypeScript
+
+                </text>
+
+            </g>
+            
+
+            <g>
+
+                <rect x="522.00"
+                    y="125"
+                    width="116.00"
+                    height="48"
+                    rx="10"
+                    fill="#171B25"
+                    stroke="#61DAFB"
+                    stroke-opacity="0.75"
+                    stroke-width="1.1"
+                    filter="url(#softGlow)"/>
+
+                <rect x="529.00"
+                    y="134"
+                    width="27"
+                    height="29"
+                    rx="5"
+                    fill="#61DAFB"
+                    fill-opacity="0.18"/>
+
+                <text x="542.50"
+                    y="153"
+                    text-anchor="middle"
+                    fill="#61DAFB"
+                    font-family="Arial, sans-serif"
+                    font-size="10"
+                    font-weight="bold">
+
+                    R
+
+                </text>
+
+                <text x="562.00"
+                    y="154"
+                    fill="#F5F5F5"
+                    font-family="Arial, sans-serif"
+                    font-size="11"
+                    font-weight="bold">
+
+                    React
+
+                </text>
+
+            </g>
+            
+
+            <g>
+
+                <rect x="22.00"
+                    y="186"
+                    width="116.00"
+                    height="48"
+                    rx="10"
+                    fill="#171B25"
+                    stroke="#7952B3"
+                    stroke-opacity="0.75"
+                    stroke-width="1.1"
+                    filter="url(#softGlow)"/>
+
+                <rect x="29.00"
+                    y="195"
+                    width="27"
+                    height="29"
+                    rx="5"
+                    fill="#7952B3"
+                    fill-opacity="0.18"/>
+
+                <text x="42.50"
+                    y="214"
+                    text-anchor="middle"
+                    fill="#7952B3"
+                    font-family="Arial, sans-serif"
+                    font-size="10"
+                    font-weight="bold">
+
+                    B
+
+                </text>
+
+                <text x="62.00"
+                    y="215"
+                    fill="#F5F5F5"
+                    font-family="Arial, sans-serif"
+                    font-size="11"
+                    font-weight="bold">
+
+                    Bootstrap
+
+                </text>
+
+            </g>
+            
+
+            <g>
+
+                <rect x="147.00"
+                    y="186"
+                    width="116.00"
+                    height="48"
+                    rx="10"
+                    fill="#171B25"
+                    stroke="#88CE02"
+                    stroke-opacity="0.75"
+                    stroke-width="1.1"
+                    filter="url(#softGlow)"/>
+
+                <rect x="154.00"
+                    y="195"
+                    width="27"
+                    height="29"
+                    rx="5"
+                    fill="#88CE02"
+                    fill-opacity="0.18"/>
+
+                <text x="167.50"
+                    y="214"
+                    text-anchor="middle"
+                    fill="#88CE02"
+                    font-family="Arial, sans-serif"
+                    font-size="10"
+                    font-weight="bold">
+
+                    G
+
+                </text>
+
+                <text x="187.00"
+                    y="215"
+                    fill="#F5F5F5"
+                    font-family="Arial, sans-serif"
+                    font-size="11"
+                    font-weight="bold">
+
+                    GSAP
+
+                </text>
+
+            </g>
+            
+
+            <g>
+
+                <rect x="272.00"
+                    y="186"
+                    width="116.00"
+                    height="48"
+                    rx="10"
+                    fill="#171B25"
+                    stroke="#0055FF"
+                    stroke-opacity="0.75"
+                    stroke-width="1.1"
+                    filter="url(#softGlow)"/>
+
+                <rect x="279.00"
+                    y="195"
+                    width="27"
+                    height="29"
+                    rx="5"
+                    fill="#0055FF"
+                    fill-opacity="0.18"/>
+
+                <text x="292.50"
+                    y="214"
+                    text-anchor="middle"
+                    fill="#0055FF"
+                    font-family="Arial, sans-serif"
+                    font-size="10"
+                    font-weight="bold">
+
+                    F
+
+                </text>
+
+                <text x="312.00"
+                    y="215"
+                    fill="#F5F5F5"
+                    font-family="Arial, sans-serif"
+                    font-size="11"
+                    font-weight="bold">
+
+                    Framer
+
+                </text>
+
+            </g>
+            
+
+            <g>
+
+                <rect x="397.00"
+                    y="186"
+                    width="116.00"
+                    height="48"
+                    rx="10"
+                    fill="#171B25"
+                    stroke="#FFFFFF"
+                    stroke-opacity="0.75"
+                    stroke-width="1.1"
+                    filter="url(#softGlow)"/>
+
+                <rect x="404.00"
+                    y="195"
+                    width="27"
+                    height="29"
+                    rx="5"
+                    fill="#FFFFFF"
+                    fill-opacity="0.18"/>
+
+                <text x="417.50"
+                    y="214"
+                    text-anchor="middle"
+                    fill="#FFFFFF"
+                    font-family="Arial, sans-serif"
+                    font-size="10"
+                    font-weight="bold">
+
+                    3D
+
+                </text>
+
+                <text x="437.00"
+                    y="215"
+                    fill="#F5F5F5"
+                    font-family="Arial, sans-serif"
+                    font-size="11"
+                    font-weight="bold">
+
+                    Three.js
+
+                </text>
+
+            </g>
+            
+
+            <g>
+
+                <rect x="522.00"
+                    y="186"
+                    width="116.00"
+                    height="48"
+                    rx="10"
+                    fill="#171B25"
+                    stroke="#4479A1"
+                    stroke-opacity="0.75"
+                    stroke-width="1.1"
+                    filter="url(#softGlow)"/>
+
+                <rect x="529.00"
+                    y="195"
+                    width="27"
+                    height="29"
+                    rx="5"
+                    fill="#4479A1"
+                    fill-opacity="0.18"/>
+
+                <text x="542.50"
+                    y="214"
+                    text-anchor="middle"
+                    fill="#4479A1"
+                    font-family="Arial, sans-serif"
+                    font-size="10"
+                    font-weight="bold">
+
+                    DB
+
+                </text>
+
+                <text x="562.00"
+                    y="215"
+                    fill="#F5F5F5"
+                    font-family="Arial, sans-serif"
+                    font-size="11"
+                    font-weight="bold">
+
+                    SQL
+
+                </text>
+
+            </g>
+            
+
+            <g>
+
+                <rect x="22.00"
+                    y="247"
+                    width="116.00"
+                    height="48"
+                    rx="10"
+                    fill="#171B25"
+                    stroke="#00A1E0"
+                    stroke-opacity="0.75"
+                    stroke-width="1.1"
+                    filter="url(#softGlow)"/>
+
+                <rect x="29.00"
+                    y="256"
+                    width="27"
+                    height="29"
+                    rx="5"
+                    fill="#00A1E0"
+                    fill-opacity="0.18"/>
+
+                <text x="42.50"
+                    y="275"
+                    text-anchor="middle"
+                    fill="#00A1E0"
+                    font-family="Arial, sans-serif"
+                    font-size="10"
+                    font-weight="bold">
+
+                    SAP
+
+                </text>
+
+                <text x="62.00"
+                    y="276"
+                    fill="#F5F5F5"
+                    font-family="Arial, sans-serif"
+                    font-size="11"
+                    font-weight="bold">
+
+                    SAP
+
+                </text>
+
+            </g>
+            
+
+            <g>
+
+                <rect x="147.00"
+                    y="247"
+                    width="116.00"
+                    height="48"
+                    rx="10"
+                    fill="#171B25"
+                    stroke="#F05032"
+                    stroke-opacity="0.75"
+                    stroke-width="1.1"
+                    filter="url(#softGlow)"/>
+
+                <rect x="154.00"
+                    y="256"
+                    width="27"
+                    height="29"
+                    rx="5"
+                    fill="#F05032"
+                    fill-opacity="0.18"/>
+
+                <text x="167.50"
+                    y="275"
+                    text-anchor="middle"
+                    fill="#F05032"
+                    font-family="Arial, sans-serif"
+                    font-size="10"
+                    font-weight="bold">
+
+                    G
+
+                </text>
+
+                <text x="187.00"
+                    y="276"
+                    fill="#F5F5F5"
+                    font-family="Arial, sans-serif"
+                    font-size="11"
+                    font-weight="bold">
+
+                    Git
+
+                </text>
+
+            </g>
+            
+
+            <g>
+
+                <rect x="272.00"
+                    y="247"
+                    width="116.00"
+                    height="48"
+                    rx="10"
+                    fill="#171B25"
+                    stroke="#FFFFFF"
+                    stroke-opacity="0.75"
+                    stroke-width="1.1"
+                    filter="url(#softGlow)"/>
+
+                <rect x="279.00"
+                    y="256"
+                    width="27"
+                    height="29"
+                    rx="5"
+                    fill="#FFFFFF"
+                    fill-opacity="0.18"/>
+
+                <text x="292.50"
+                    y="275"
+                    text-anchor="middle"
+                    fill="#FFFFFF"
+                    font-family="Arial, sans-serif"
+                    font-size="10"
+                    font-weight="bold">
+
+                    GH
+
+                </text>
+
+                <text x="312.00"
+                    y="276"
+                    fill="#F5F5F5"
+                    font-family="Arial, sans-serif"
+                    font-size="11"
+                    font-weight="bold">
+
+                    GitHub
+
+                </text>
+
+            </g>
+            
+
+            <g>
+
+                <rect x="397.00"
+                    y="247"
+                    width="116.00"
+                    height="48"
+                    rx="10"
+                    fill="#171B25"
+                    stroke="#D97757"
+                    stroke-opacity="0.75"
+                    stroke-width="1.1"
+                    filter="url(#softGlow)"/>
+
+                <rect x="404.00"
+                    y="256"
+                    width="27"
+                    height="29"
+                    rx="5"
+                    fill="#D97757"
+                    fill-opacity="0.18"/>
+
+                <text x="417.50"
+                    y="275"
+                    text-anchor="middle"
+                    fill="#D97757"
+                    font-family="Arial, sans-serif"
+                    font-size="10"
+                    font-weight="bold">
+
+                    AI
+
+                </text>
+
+                <text x="437.00"
+                    y="276"
+                    fill="#F5F5F5"
+                    font-family="Arial, sans-serif"
+                    font-size="11"
+                    font-weight="bold">
+
+                    Claude
+
+                </text>
+
+            </g>
+            
+
+            <g>
+
+                <rect x="522.00"
+                    y="247"
+                    width="116.00"
+                    height="48"
+                    rx="10"
+                    fill="#171B25"
+                    stroke="#FFFFFF"
+                    stroke-opacity="0.75"
+                    stroke-width="1.1"
+                    filter="url(#softGlow)"/>
+
+                <rect x="529.00"
+                    y="256"
+                    width="27"
+                    height="29"
+                    rx="5"
+                    fill="#FFFFFF"
+                    fill-opacity="0.18"/>
+
+                <text x="542.50"
+                    y="275"
+                    text-anchor="middle"
+                    fill="#FFFFFF"
+                    font-family="Arial, sans-serif"
+                    font-size="10"
+                    font-weight="bold">
+
+                    AI
+
+                </text>
+
+                <text x="562.00"
+                    y="276"
+                    fill="#F5F5F5"
+                    font-family="Arial, sans-serif"
+                    font-size="11"
+                    font-weight="bold">
+
+                    Copilot
+
+                </text>
+
+            </g>
+            
+
+        <line x1="22" y1="396"
+            x2="638" y2="396"
+            stroke="#2370E6"
+            stroke-opacity="0.45"
+            stroke-width="1"/>
+        
+
+        <text x="22" y="411"
+            fill="#A0A9B8"
+            font-family="monospace"
+            font-size="8"
+            letter-spacing="1">
+
+            SHINOBI TECHNOLOGY ARSENAL
+
+        </text>
+        
+</svg>

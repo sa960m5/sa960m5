@@ -28,6 +28,32 @@
 - 🌀 Turning ideas into real-world applications.
 
 
+## ⚡ Jutsu Arsenal
+
+<div align="center">
+
+<table>
+<tr>
+<td width="60%" align="center" valign="middle">
+
+<img src="./assets/skills-showcase.svg"
+     width="100%"
+     alt="Jutsu Arsenal Technologies"/>
+
+</td>
+<td width="40%" align="center" valign="middle">
+
+<img src="./assets/jutsu-character.gif"
+     width="100%"
+     alt="Animated Ninja Character"/>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+
 ## ⚔️ Featured Ninja Missions
 
 <div align="center">

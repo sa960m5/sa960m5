@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="460"
+     height="150"
+     viewBox="0 0 460 150"
+     role="img"
+     aria-labelledby="title description">
+
+    <title id="title">face_age_estimator</title>
+
+    <desc id="description">
+        Explore this project on GitHub.
+    </desc>
+
+    <defs>
+
+        
+        <filter id="glow">
+            <feGaussianBlur stdDeviation="3"
+                            result="blur"/>
+
+            <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+        </filter>
+        
+
+        <linearGradient id="cardGradient"
+                        x1="0"
+                        y1="0"
+                        x2="1"
+                        y2="1">
+
+            <stop offset="0%"
+                  stop-color="#171B25"/>
+
+            <stop offset="100%"
+                  stop-color="#10131C"/>
+
+        </linearGradient>
+
+        <linearGradient id="accentGradient">
+
+            <stop offset="0%"
+                  stop-color="#FF7A00"/>
+
+            <stop offset="100%"
+                  stop-color="#FFD700"/>
+
+        </linearGradient>
+
+    </defs>
+
+    <style>
+
+        .title {
+            font-family: Arial, sans-serif;
+            font-size: 19px;
+            font-weight: bold;
+            fill: #F5F5F5;
+        }
+
+        .description {
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            fill: #A0A9B8;
+        }
+
+        .meta {
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            fill: #A0A9B8;
+        }
+
+        .label {
+            font-family: Arial, sans-serif;
+            font-size: 9px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            fill: #FF7A00;
+        }
+
+    </style>
+
+    <!-- CARD BACKGROUND -->
+
+    <rect x="5"
+          y="5"
+          width="450"
+          height="140"
+          rx="13"
+          fill="url(#cardGradient)"
+          stroke="#FF7A00"
+          stroke-width="2"
+          opacity="0.98"/>
+
+    <!-- TOP ACCENT -->
+
+    <rect x="24"
+          y="22"
+          width="4"
+          height="92"
+          rx="2"
+          fill="url(#accentGradient)"/>
+
+    <!-- NINJA LABEL -->
+
+    <text x="42"
+          y="30"
+          class="label">
+        NINJA MISSION
+    </text>
+
+    <!-- REPOSITORY NAME -->
+
+    <text x="42"
+          y="61"
+          class="title">
+        face_age_estimator
+    </text>
+
+    <!-- DESCRIPTION -->
+
+    <text x="42"
+          y="85"
+          class="description">
+        Explore this project on GitHub.
+    </text>
+
+    <!-- LANGUAGE AND STATS -->
+
+    
+        <circle cx="42" cy="116" r="5"
+                fill="#3776AB"/>
+
+        <text x="56" y="121"
+              class="meta">
+            Python
+        </text>
+        
+
+    
+        <text x="310" y="121" class="meta">
+            Stars: 1
+        </text>
+        
+        <text x="390" y="121" class="meta">
+            Forks: 0
+        </text>
+        
+
+    <!-- CORNER DECORATION -->
+
+    <path d="M420 20 L440 20 L440 40"
+          fill="none"
+          stroke="#FFD700"
+          stroke-width="2"
+          opacity="0.7"/>
+
+    <path d="M20 125 L20 135 L30 135"
+          fill="none"
+          stroke="#FF7A00"
+          stroke-width="2"
+          opacity="0.7"/>
+
+</svg>

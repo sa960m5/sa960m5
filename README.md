@@ -39,18 +39,6 @@
 </div>
 
 
-## ⚔️ Featured Ninja Missions
-
-| Repository | Language | Stars | Forks |
-|---|---|---:|---:|
-| [sa960m5](https://github.com/sa960m5/sa960m5) | Not specified | ⭐ 2 | 🍴 0 |
-| [SENTINEL-ZAALIMA-main](https://github.com/sa960m5/SENTINEL-ZAALIMA-main) | Python | ⭐ 1 | 🍴 0 |
-| [photon-v2](https://github.com/sa960m5/photon-v2) | Python | ⭐ 1 | 🍴 0 |
-| [SENTINEL-ZAALIMA](https://github.com/sa960m5/SENTINEL-ZAALIMA) | Python | ⭐ 1 | 🍴 0 |
-| [face_age_estimator](https://github.com/sa960m5/face_age_estimator) | Python | ⭐ 1 | 🍴 0 |
-| [EAHP-Project-PHP](https://github.com/sa960m5/EAHP-Project-PHP) | PHP | ⭐ 1 | 🍴 0 |
-
-
 ## 🍥 My Ninja Way
 
 <div align="center">

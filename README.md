@@ -60,16 +60,16 @@
 
 <table>
 <tr>
-<td><a href="https://github.com/sa960m5/sa960m5">
-<img src="./assets/repositories/01-sa960m5-90043a9.svg"
-     width="460"
-     alt="sa960m5 - Open GitHub Repository"/>
-</a>
-</td>
 <td><a href="https://github.com/sa960m5/SENTINEL-ZAALIMA-main">
-<img src="./assets/repositories/02-sentinel-zaalima-main-4ebd37f.svg"
+<img src="./assets/repositories/01-sentinel-zaalima-main-4ebd37f.svg"
      width="460"
      alt="SENTINEL-ZAALIMA-main - Open GitHub Repository"/>
+</a>
+</td>
+<td><a href="https://github.com/sa960m5/sa960m5">
+<img src="./assets/repositories/02-sa960m5-90043a9.svg"
+     width="460"
+     alt="sa960m5 - Open GitHub Repository"/>
 </a>
 </td>
 </tr>

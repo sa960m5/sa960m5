@@ -7,10 +7,10 @@
      role="img"
      aria-labelledby="title description">
 
-    <title id="title">EAHP-Project-PHP</title>
+    <title id="title">BLACKWOLF-VIGILANTIS</title>
 
     <desc id="description">
-        Explore this project on GitHub.
+        A local-first, evidence-driven, cross-platform security posture assessmen...
     </desc>
 
     <defs>
@@ -118,7 +118,7 @@
     <text x="42"
           y="61"
           class="title">
-        EAHP-Project-PHP
+        BLACKWOLF-VIGILANTIS
     </text>
 
     <!-- DESCRIPTION -->
@@ -126,24 +126,24 @@
     <text x="42"
           y="85"
           class="description">
-        Explore this project on GitHub.
+        A local-first, evidence-driven, cross-platform security posture assessmen...
     </text>
 
     <!-- LANGUAGE AND STATS -->
 
     
         <circle cx="42" cy="116" r="5"
-                fill="#777BB4"/>
+                fill="#3178C6"/>
 
         <text x="56" y="121"
               class="meta">
-            PHP
+            TypeScript
         </text>
         
 
     
         <text x="310" y="121" class="meta">
-            Stars: 1
+            Stars: 0
         </text>
         
         <text x="390" y="121" class="meta">

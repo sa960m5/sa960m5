@@ -60,44 +60,44 @@
 
 <table>
 <tr>
+<td><a href="https://github.com/sa960m5/BLACKWOLF-VIGILANTIS">
+<img src="./assets/repositories/01-blackwolf-vigilantis-27bb72d.svg"
+     width="460"
+     alt="BLACKWOLF-VIGILANTIS - Open GitHub Repository"/>
+</a>
+</td>
 <td><a href="https://github.com/sa960m5/SENTINEL-ZAALIMA-main">
-<img src="./assets/repositories/01-sentinel-zaalima-main-4ebd37f.svg"
+<img src="./assets/repositories/02-sentinel-zaalima-main-4ebd37f.svg"
      width="460"
      alt="SENTINEL-ZAALIMA-main - Open GitHub Repository"/>
 </a>
 </td>
+</tr>
+<tr>
 <td><a href="https://github.com/sa960m5/sa960m5">
-<img src="./assets/repositories/02-sa960m5-90043a9.svg"
+<img src="./assets/repositories/03-sa960m5-90043a9.svg"
      width="460"
      alt="sa960m5 - Open GitHub Repository"/>
 </a>
 </td>
-</tr>
-<tr>
 <td><a href="https://github.com/sa960m5/photon-v2">
-<img src="./assets/repositories/03-photon-v2-ba1c2d4.svg"
+<img src="./assets/repositories/04-photon-v2-ba1c2d4.svg"
      width="460"
      alt="photon-v2 - Open GitHub Repository"/>
 </a>
 </td>
+</tr>
+<tr>
 <td><a href="https://github.com/sa960m5/SENTINEL-ZAALIMA">
-<img src="./assets/repositories/04-sentinel-zaalima-cf9a8c0.svg"
+<img src="./assets/repositories/05-sentinel-zaalima-cf9a8c0.svg"
      width="460"
      alt="SENTINEL-ZAALIMA - Open GitHub Repository"/>
 </a>
 </td>
-</tr>
-<tr>
 <td><a href="https://github.com/sa960m5/face_age_estimator">
-<img src="./assets/repositories/05-face_age_estimator-46b9f17.svg"
+<img src="./assets/repositories/06-face_age_estimator-46b9f17.svg"
      width="460"
      alt="face_age_estimator - Open GitHub Repository"/>
-</a>
-</td>
-<td><a href="https://github.com/sa960m5/EAHP-Project-PHP">
-<img src="./assets/repositories/06-eahp-project-php-e858549.svg"
-     width="460"
-     alt="EAHP-Project-PHP - Open GitHub Repository"/>
 </a>
 </td>
 </tr>
